@@ -3,7 +3,7 @@ import BaseLayout from "../../layouts/BaseLayout.astro";
 
 const title = "VolEq support | Patrik Dóczy";
 const description =
-  "Installation, troubleshooting, issue reporting, and private support guidance for the current VolEq Community release.";
+  "Installation, troubleshooting, issue reporting, and private support guidance for VolEq on macOS.";
 ---
 
 <BaseLayout {title} {description} pathname="/support/voleq/">
@@ -32,18 +32,17 @@ const description =
         <ul class="requirements">
           <li>Apple Silicon Mac</li>
           <li>macOS 14.2 or later</li>
-          <li>VolEq Community v0.1.0</li>
+          <li>VolEq v0.1.1</li>
         </ul>
         <p><a href="/privacy/voleq/">VolEq privacy policy</a></p>
       </aside>
 
       <div class="prose">
         <div class="early-release" role="note">
-          <h2>Read before installing</h2>
+          <h2>Upgrading from v0.1.0?</h2>
           <p>
-            v0.1.0 has known permission-denial and full-system-sleep defects.
-            Review the latest release page and the current repository
-            documentation before installation.
+            Remove <strong>VolEq Community.app</strong> from Applications before installing
+            v0.1.1. The new app is named <strong>VolEq</strong>.
           </p>
         </div>
 
@@ -55,36 +54,28 @@ const description =
               >latest release page</a
             > and download the Apple Silicon DMG.
           </li>
-          <li>
-            Open the DMG and drag <strong>VolEq Community</strong> to Applications.
-          </li>
+          <li>Open the DMG and drag <strong>VolEq</strong> to Applications.</li>
           <li>Launch the installed application.</li>
           <li>
             Start audio in the application you want to level, choose Start, and
             follow the macOS System Audio Recording prompt.
           </li>
         </ol>
-        <p>
-          The published v0.1.0 application is still named <strong
-            >VolEq Community</strong
-          >; the shorter application name belongs to the unreleased 0.1.1
-          source.
-        </p>
 
         <h2>Troubleshooting</h2>
         <p>
           If VolEq is active but you hear no sound, use its <strong
             >No sound?</strong
           > help to open Privacy &amp; Security → Screen &amp; System Audio Recording.
-          For the current sleep/wake issue, stop or quit VolEq to restore the original
-          path, then start it again.
+          If VolEq reports <strong>Leveling Did Not Resume</strong> after wake, choose
+          <strong>Try Again</strong>.
         </p>
         <p>
-          Prefer the canonical{" "}
-          <a
+          The public v0.1.1 download passed one full-system sleep/wake test. See
+          the <a
             href="https://github.com/DPatrikI/voleq-community/blob/master/docs/COMPATIBILITY.md"
-            >compatibility documentation</a
-          > over copied troubleshooting instructions that may drift.
+            >compatibility notes</a
+          > for what was and wasn’t tested.
         </p>
 
         <h2>Report a reproducible problem</h2>
